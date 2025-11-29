@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+.gradient-bg {
+  height: 200px;
+  background: linear-gradient(270deg, #ff6b6b, #feca57, #1dd1a1, #54a0ff);
+  background-size: 600% 600%;
+  animation: wave 10s ease infinite;
+}
+
+@keyframes wave {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+</style>
+</head>
+<body>
+     <div class="gradient-bg"></div>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .b{
+            position:static;
+            height: 100px;
+            width: 300px;
+            background-color: lightblue;
+            border: 2px solid darkblue;
+        }
+        .Bu{
+            position: relative;
+            height: 150;
+            width: 100;
+            background-color: blue;
+            padding: 1px;
+        }
+        .b2{
+            height: 100px;
+            width: 300px;
+            background-color: lightblue;
+            border: 2px solid darkblue;
+
+    }
+    .Bu2{
+        position: relative;top: 20px; left: 20px;
+        height: 150px;
+        width: 100px;
+        background-color: blue;
+        padding: 2px;
+
+    }
+
+    .b3{
+            position: relative;
+             height: 100px;
+            width: 300px;
+            background-color: lightblue;
+            border: 2px solid darkblue;
+
+    }
+    .Bu3{
+        position:absolute;bottom: 2px; right: 2px;
+        height: 10px;
+        width: 90px;
+        background-color: blue;
+        padding: 10px;
+    }
+    .b4{
+        position: relative;
+        width: 300;
+        height: 100;
+        background-color: lightblue;
+        border-color: darkblue;
+    }
+    .Bu4{
+        position: fixed; top: 10px; right: 10px;
+        background-color: blue;
+        padding: 10px;
+        color: white;
+    }
+    .b5{
+        overflow: auto;
+        width: 200px;
+        height: 140px;
+        background-color: lightblue;
+        border-color: darkblue;
+    }
+    .Bu5{
+        position: sticky; top: px;
+        background-color: blue;
+        color:white;
+        padding: 10px;
+    }
+    
+    </style>
+</head>
+<body>
+    <div>
+    <h1>Position:static(default)</h1>
+    <div class="b"><div>
+    <a class="Bu">Static</a>
+    </div>
+    </div>
+
+    <div>
+    <h1>Position:relative</h1>
+    <div class="b2">
+    <a class="Bu2">relative</a>
+     </div>
+
+    <div>
+    <h1>Position:Absolute</h1>
+    <div class="b3">
+    <a class="Bu3">Absolute</a>
+     </div>
+
+     <h1>Position fixed(sticks to viewport)</h1>
+     <div class="b4">
+        <a class="Bu4">fixed</a>
+        </div>
+
+            <h1>Position Sticky</h1>
+            <div class="b5">
+            <a class="Bu5">Sticky</a>
+            <p style="height: 500px;">some more content....<br>
+                keep scrolling class...<br>
+                <br>sticky steps and contener and.</p>
+        </div><br><br>
+
+        <div class="b6">
+              <img src="image_1.jpg" style="height: 600px; width: 600px;">
+            </div>       
+</body>
+</html>

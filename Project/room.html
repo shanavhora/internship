@@ -1,0 +1,57 @@
+<!doctype html>
+<html>
+<head>
+  <title>Rooms — Boutique Stay</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Boutique Stay</div>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="rooms.html">Rooms</a>
+    <a href="amenities.html">Amenities</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<section>
+  <h1>Our Rooms</h1>
+
+  <!-- Room 1 -->
+  <div class="room-card">
+    <div id="room1" style="width:40%; position:relative;">
+      <img class="slide-img" src="images/room1a.jpg" style="width:100%;">
+      <img class="slide-img" src="images/room1b.jpg" style="width:100%; display:none;">
+      <img class="slide-img" src="images/room1c.jpg" style="width:100%; display:none;">
+    </div>
+
+    <div class="room-info">
+      <h2>Deluxe Room</h2>
+      <p>Spacious room with king-size bed, balcony, and city view.</p>
+      <p class="price">₹4,999 / night</p>
+      <button onclick="prevImage('room1')">Prev</button>
+      <button onclick="nextImage('room1')">Next</button>
+    </div>
+  </div>
+
+  <!-- Room 2 -->
+  <div class="room-card">
+    <img src="images/room2.jpg">
+    <div class="room-info">
+      <h2>Luxury Suite</h2>
+      <p>Premium suite with living area and luxury washroom.</p>
+      <p class="price">₹7,999 / night</p>
+    </div>
+  </div>
+
+</section>
+     <footer>
+    
+        &copy; hotel booking ui
+    </footer>
+</body>
+</html>

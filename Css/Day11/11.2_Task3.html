@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+.gallery-scene {
+  perspective: 1000px;
+  width: 480px; height: 180px;
+  margin: 100px auto;
+}
+.wall {
+  display: flex; gap: 15px;
+  transform-style: preserve-3d;
+  transition: transform 0.1s ease;
+}
+.wall img {
+  width: 150px; height: 150px;
+  border-radius: 8px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+</style>
+
+<script>
+const wall = document.querySelector('.wall');
+document.querySelector('.gallery-scene').addEventListener('mousemove', e => {
+  const rect = e.currentTarget.getBoundingClientRect();
+  const x = e.clientX - rect.left - rect.width/2;
+  const y = e.clientY - rect.top - rect.height/2;
+  const rotateX = (y / rect.height) * -15;
+  const rotateY = (x / rect.width) * 15;
+  wall.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+});
+document.querySelector('.gallery-scene').addEventListener('mouseleave', () => {
+  wall.style.transform = 'rotateX(0) rotateY(0)';
+});
+</script>
+</head>
+<body>
+     <div class="gallery-scene">
+  <div class="wall">
+    <img src="https://picsum.photos/150?1">
+    <img src="https://picsum.photos/150?2">
+    <img src="https://picsum.photos/150?3">
+  </div>
+</div>
+</body>
+</html>

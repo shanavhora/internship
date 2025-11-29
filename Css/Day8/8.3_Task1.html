@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+  display: flex;
+  background: #ddd;
+  height: 100px;
+}
+
+.box {
+  background: lightblue;
+  margin: 5px;
+  text-align: center;
+  line-height: 90px;
+  font-weight: bold;
+  color: white;
+  flex-grow: 0;
+}
+
+.one { flex-grow: 1; background: rgb(13, 13, 245); }
+.two { flex-grow: 2; background: rgb(13, 13, 245); }
+.three { flex-grow: 1; background: rgb(13, 13, 245); }
+    </style>
+</head>
+<body>
+    <div class="container">
+  <div class="box one">Sider</div>
+  <div class="box two">Main</div>
+  <div class="box three">Sider</div>
+</div>
+</body>
+</html>

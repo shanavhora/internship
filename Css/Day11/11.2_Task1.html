@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+.scene {
+  perspective: 1000px;
+  width: 200px;
+  height: 200px;
+  margin: 80px auto;
+}
+.wheel {
+  width: 100%; height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  animation: spinWheel 10s linear infinite;
+}
+.wheel div {
+  position: absolute;
+  width: 60px; height: 60px;
+  background: #3498db;
+  color: white; font-size: 28px;
+  border-radius: 50%;
+  display: flex; justify-content: center; align-items: center;
+  transform-origin: center;
+}
+.wheel div:nth-child(1) { transform: rotateY(0deg) translateZ(120px); }
+.wheel div:nth-child(2) { transform: rotateY(72deg) translateZ(120px); }
+.wheel div:nth-child(3) { transform: rotateY(144deg) translateZ(120px); }
+.wheel div:nth-child(4) { transform: rotateY(216deg) translateZ(120px); }
+.wheel div:nth-child(5) { transform: rotateY(288deg) translateZ(120px); }
+
+@keyframes spinWheel {
+  to { transform: rotateY(360deg); }
+}
+</style>
+</head>
+<body>
+    <div class="scene">
+  <div class="wheel">
+    <div>🏠</div>
+    <div>📦</div>
+    <div>📞</div>
+    <div>🛍️</div>
+    <div>⚙️</div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: -300px;
+  background: #2ecc71;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 6px;
+  animation: slideIn 0.6s ease forwards, fadeOut 0.6s ease 3s forwards;
+}
+
+@keyframes slideIn {
+  from { right: -300px; opacity: 0; }
+  to { right: 20px; opacity: 1; }
+}
+@keyframes fadeOut {
+  to { opacity: 0; transform: translateY(30px); }
+}
+</style>
+</head>
+<body>
+     <div class="toast">✅ Saved Successfully!</div>
+</body>
+</html>

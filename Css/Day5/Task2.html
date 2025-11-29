@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .visile{
+            overflow: visible;
+        }
+        .hiddent{
+            overflow: hidden;
+        }
+        .sroll{
+            overflow: scroll;
+        }
+        .auto{
+            overflow: auto;
+        }
+    </style>
+</head>
+<body>
+    <h2>1.overflow visible</h2>
+    <div style="width: 200px; height: 80px;background-color: lightblue; border: 1px solid darkblue; overflow: visible; border-radius: 4px;">
+        Content just Spills outside this box.<br>
+        Lorem ipsum dolor sit amet,consectetur elit.Sed line will escape out.
+    </div>
+
+    <h2>2.overflow hidden</h2>
+    <div style="width: 200px; height: 80px;background-color: lightblue; border: 1px solid darkblue; overflow: hidden; border-radius: 4px;">
+        Extra content is clipped,no scrollbars.<br>
+        Lorem ipsum dolor sit amet,consectetur elit.Sed line will escape out.
+        </div>
+
+         <h2>3.overflow scroll</h2>
+    <div style="width: 200px; height: 80px;background-color: lightblue; border: 1px solid darkblue; overflow: scroll; border-radius: 4px;">
+        Always shows scrollbars even if not needed.<br>
+        Lorem ipsum dolor sit amet,consectetur elit.Sed line will escape out.
+        </div>
+
+         <h2>4.overflow auto</h2>
+    <div style="width: 200px; height: 80px;background-color: lightblue; border: 1px solid darkblue; overflow: auto; border-radius: 4px;">
+        scrollbars only appear if content overflow.<br>
+        Lorem ipsum dolor sit amet,consectetur elit.Sed line will escape out.
+        </div>
+
+         <h2>5.overflow-x only (horizontal scroll) </h2>
+    <div style="width: 200px; height: 80px;background-color: lightblue; border: 1px solid darkblue; overflow-x: scroll; border-radius: 4px;">
+        Extra content is clipped,no scrollbars Lorem ipsum dolor sit amet,consectetur elit.<br>
+        </div>
+
+         <h2>4.overflow-y only (vertical scroll)</h 2>
+    <div style="width: 200px; height: 80px;background-color: lightblue; border: 1px solid darkblue; overflow-y:scroll; border-radius: 4px;">
+        line 1<br>
+        line 2<br>
+        line 3<br>
+        line 4<br>
+        line 5<br>
+        line 6<br>
+        line 7<br>
+        </div>
+    </body>
+</html>

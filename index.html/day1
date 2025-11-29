@@ -1,0 +1,17 @@
+<table border='1'> 
+  <tr>
+    <th>Name</th>
+    <th>Age</th>
+    <th>Role</th>
+  </tr>
+  <tr>
+    <td>Rahil</td>
+    <td>22</td>
+    <td>Intern</td>
+  </tr>
+  <tr>
+    <td>Priya</td>
+    <td>25</td>
+    <td>Frontend Developer</td>
+  </tr>
+</table>
